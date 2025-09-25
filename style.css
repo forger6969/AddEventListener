@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.numberInput {
+    width: 331px;
+    height: 51px;
+    background-color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 23px;
+    padding-left: 13px;
+}
+
+.sendBtn {
+    background-color: #2A2A2A;
+    width: 112px;
+    height: 51px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 23px;
+    border: none;
+    color: white;
+}
+
+.numberBox {
+    background-color: #2A2A2A;
+    width: 478px;
+    height: 134px;
+    border-radius: 32px;
+    box-shadow: 0 3px 0.5px 2px #8d8c8c80;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.minusBtn {
+    background-color: transparent;
+    border: none;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.plusBtn {
+    background-color: transparent;
+    border: none;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+p {
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.inputBtn-box {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.colorInput {
+    display: flex;
+    margin: 0 auto;
+}
+
+.content {
+    width: fit-content;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.numberP {
+    font-weight: 600;
+    font-size: 60px;
+    color: white;
+}
